@@ -35,7 +35,7 @@ export default function ChatPage() {
   const [moodSaving, setMoodSaving] = useState(false);
   const [moodSaved, setMoodSaved] = useState<number | null>(null);
 
-  // ✅ prevents overwriting saved chat when the page remounts
+ 
   const [hydrated, setHydrated] = useState(false);
 
   // Load from localStorage once per sessionId
